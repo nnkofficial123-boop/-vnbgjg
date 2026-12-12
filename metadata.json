@@ -1,0 +1,6 @@
+{
+  "name": "AGI Guide — Learn Artificial General Intelligence",
+  "description": "A clear, interactive beginner's guide to understanding Artificial General Intelligence, how it differs from narrow AI, and the core concepts shaping the future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
